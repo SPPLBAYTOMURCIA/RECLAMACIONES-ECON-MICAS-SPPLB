@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reclamaciones económicas — SPPLB</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img class="logo logo--round" src="assets/Escudo_SPPLB_AYTO_MURCIA.jpg" alt="Sección Sindical SPPLB Ayto. de Murcia" />
+      <img class="logo" src="assets/Logo_SPPLB_sin_fondo.png" alt="SPPLB" />
+      <img class="logo logo--small" src="assets/logo_confesep.png" alt="ESEP" />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Reclamaciones económicas</h1>
+      <p class="lead">SI ERES AFILIADO DEL SPPLB Y CREES QUE PUEDES ESTAR AFECTADO POR ESTAS SITUACIONES, INTRODUCE EL CORREO ELECTRÓNICO QUE FIGURA EN NUESTRA BASE DE DATOS Y PODRÁS DESCARGAR LA SOLICITUD QUE DEBES TRAMITAR PARA SOLUCIONARLO:</p>
+      <p class="note">SI TIENES CUALQUIER DUDA, CONTACTA CON TU DELEGADO DEL SPPLB.</p>
+    </section>
+
+    <section class="access card">
+      <div>
+        <h2>Acceso a descargas</h2>
+        <p>Introduce tu correo autorizado. La descarga se validará de forma segura en el servidor (Netlify Functions).</p>
+      </div>
+
+      <form id="accessForm" class="accessForm" autocomplete="on">
+        <label class="field">
+          <span>Correo electrónico</span>
+          <input id="email" name="email" type="email" inputmode="email" placeholder="tu.nombre@dominio.es" required />
+        </label>
+        <button id="saveEmail" class="btn" type="submit">Guardar</button>
+      </form>
+
+      <div class="status" aria-live="polite" id="status"></div>
+    </section>
+
+    <section class="grid" aria-label="Opciones de reclamación">
+      
+      <article class="option card">
+        <h3>Pluses en vacaciones</h3>
+        <p class="muted">Procede cuando se realiza CRJ, ya que el abono del período de vacaciones se debe realizar en proporción al periodo de permanencia en el régimen de jornadas especiales, y se están abonando solo los pluses del mes de vacaciones.</p>
+        <p class="muted"><strong>Solicitud:</strong> Se solicita que se paguen las cantidades proporcionales que no se han abonado, por los periodos no prescritos (4 años), con los intereses correspondientes.</p>
+        <div class="actions">
+          <button class="btn btn--primary download" data-doc="vacaciones" type="button">
+            Descargar formato de solicitud
+          </button>
+        </div>
+      </article>
+      
+      <article class="option card">
+        <h3>Turnicidad, nocturnidad y festividad en pagas extras</h3>
+        <p class="muted">Procede cuando se realizan habitualmente servicios en periodos nocturnos y festivos, ya que no se han abonado en las pagas extras y la jurisprudencia ha establecido que deben considerarse parte del salario estructural.</p>
+        <p class="muted"><strong>Solicitud:</strong> Se solicita que se paguen los pluses de turnicidad, nocturnidad y festividad que no se han cobrado en las pagas extras, por los periodos no prescritos (4 años), con los intereses correspondientes.</p>
+        <div class="actions">
+          <button class="btn btn--primary download" data-doc="pagas_extras" type="button">
+            Descargar formato de solicitud
+          </button>
+        </div>
+      </article>
+      
+      <article class="option card">
+        <h3>Pluses en asuntos propios</h3>
+        <p class="muted">Procede cuando se ha disfrutado del permiso por asuntos propios en turnos que llevaban aparejados pluses que no se han pagado.</p>
+        <p class="muted"><strong>Solicitud:</strong> Se solicita que se paguen los pluses que no se han abonado cuando se ha disfrutado del permiso por asuntos propios, por los periodos no prescritos (4 años), con los intereses correspondientes.</p>
+        <div class="actions">
+          <button class="btn btn--primary download" data-doc="asuntos_propios" type="button">
+            Descargar formato de solicitud
+          </button>
+        </div>
+      </article>
+      
+    </section>
+
+    <footer class="footer">
+      <p>SPPLB — Sección Sindical Ayuntamiento de Murcia</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
